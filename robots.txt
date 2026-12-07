@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Sitemap à activer quand le domaine définitif sera connu :
+# 1. renomme sitemap.a-configurer.xml en sitemap.xml
+# 2. remplace TON-PSEUDO.github.io/techfacile par ton URL dans le fichier
+# 3. rétablis la ligne : Sitemap: https://TON-DOMAINE/sitemap.xml
