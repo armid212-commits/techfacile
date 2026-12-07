@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Illustration arnaques en ligne">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe6d2"/><stop offset="1" stop-color="#dbe7ff"/></linearGradient><linearGradient id="p" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f59e0b"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#g)"/><circle cx="110" cy="380" r="120" fill="#fff" opacity=".3"/>
+<path d="M400 80 L550 340 H250 Z" fill="#fff" stroke="url(#p)" stroke-width="10" stroke-linejoin="round"/>
+<path d="M400 155 v100" stroke="#f59e0b" stroke-width="16" stroke-linecap="round"/><circle cx="400" cy="295" r="11" fill="#f59e0b"/>
+<g><rect x="520" y="120" width="190" height="120" rx="18" fill="#fff" stroke="url(#p)" stroke-width="6"/><path d="M520 140 L615 200 L710 140" fill="none" stroke="url(#p)" stroke-width="6"/></g>
+<path d="M560 300 L620 300" stroke="#2563eb" stroke-width="10" stroke-linecap="round"/><path d="M580 330 L660 330" stroke="#2563eb" stroke-width="10" stroke-linecap="round" opacity=".5"/>
+</svg>

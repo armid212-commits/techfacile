@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Illustration iPhone ou Android">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dbe7ff"/><stop offset="1" stop-color="#e8ddff"/></linearGradient><linearGradient id="p" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2563eb"/><stop offset="1" stop-color="#7c3aed"/></linearGradient><linearGradient id="q" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0f9d6e"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#g)"/><circle cx="400" cy="225" r="170" fill="#fff" opacity=".3"/>
+<rect x="175" y="80" width="185" height="310" rx="34" fill="#fff" stroke="url(#p)" stroke-width="7"/><rect x="195" y="120" width="145" height="230" rx="14" fill="#eef3ff"/><circle cx="268" cy="103" r="7" fill="#9fb0c6"/>
+<rect x="440" y="80" width="185" height="310" rx="34" fill="#fff" stroke="url(#q)" stroke-width="7"/><rect x="460" y="120" width="145" height="230" rx="14" fill="#ecfaf4"/><circle cx="533" cy="103" r="7" fill="#9fb0c6"/>
+<g fill="url(#p)" opacity=".85"><circle cx="235" cy="175" r="18"/><circle cx="300" cy="175" r="18"/><circle cx="235" cy="235" r="18"/><circle cx="300" cy="235" r="18"/></g>
+<g fill="url(#q)" opacity=".85"><circle cx="500" cy="175" r="18"/><circle cx="565" cy="175" r="18"/><circle cx="500" cy="235" r="18"/><circle cx="565" cy="235" r="18"/></g>
+<circle cx="400" cy="225" r="34" fill="#fff" stroke="url(#p)" stroke-width="6"/><path d="M386 225 L395 234 L414 214" fill="none" stroke="#2563eb" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Illustration transfert d'argent">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d3f3e7"/><stop offset="1" stop-color="#eef3ff"/></linearGradient><linearGradient id="p" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0f9d6e"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#g)"/><circle cx="120" cy="90" r="110" fill="#fff" opacity=".35"/>
+<g stroke="url(#p)" stroke-width="9" fill="none" stroke-linecap="round"><path d="M210 225 Q400 90 590 225"/><path d="M590 270 Q400 405 210 270"/></g>
+<path d="M570 200 L600 225 L570 250" fill="none" stroke="url(#p)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M230 295 L200 270 L230 245" fill="none" stroke="url(#p)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="400" cy="225" r="62" fill="#fff" stroke="url(#p)" stroke-width="7"/><path d="M370 225 h60 M400 195 v60" stroke="url(#p)" stroke-width="7" stroke-linecap="round"/>
+<g fill="url(#p)" opacity=".2"><circle cx="210" cy="225" r="38"/><circle cx="590" cy="225" r="38"/></g>
+</svg>

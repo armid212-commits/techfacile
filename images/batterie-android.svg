@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Illustration batterie Android">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dbe7ff"/><stop offset="1" stop-color="#d3f3e7"/></linearGradient><linearGradient id="p" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2563eb"/><stop offset="1" stop-color="#0f9d6e"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#g)"/><circle cx="700" cy="360" r="130" fill="#fff" opacity=".35"/>
+<rect x="305" y="70" width="190" height="320" rx="32" fill="#fff" stroke="url(#p)" stroke-width="6"/>
+<rect x="325" y="105" width="150" height="250" rx="12" fill="#eef3ff"/>
+<rect x="370" y="82" width="60" height="7" rx="4" fill="#9fb0c6"/>
+<rect x="345" y="125" width="110" height="52" rx="12" fill="url(#p)"/>
+<path d="M412 128 L385 158 L404 158 L388 182 L422 148 L403 148 Z" fill="#fff"/>
+<g fill="#0f9d6e" opacity=".25"><circle cx="220" cy="160" r="34"/><circle cx="590" cy="210" r="24"/><circle cx="200" cy="290" r="20"/></g>
+</svg>

@@ -200,6 +200,8 @@ img { max-width: 100%; height: auto; display: block; }
 .card-thumb.violet { background: linear-gradient(135deg, #e8ddff, #f5efff); }
 .card-thumb.green { background: linear-gradient(135deg, #d3f3e7, #ecfaf4); }
 .card-thumb.orange { background: linear-gradient(135deg, #ffe6d2, #fff3e9); }
+.card-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.article-hero { width: 100%; border-radius: var(--radius-sm); margin: 4px 0 28px; border: 1px solid var(--line); }
 .card-body { padding: 20px 22px 22px; display: flex; flex-direction: column; flex: 1; }
 .card-meta { color: var(--muted); font-size: .78rem; font-weight: 600; }
 .card-body h3 { margin: 9px 0 8px; font-size: 1.13rem; line-height: 1.35; letter-spacing: -.015em; }

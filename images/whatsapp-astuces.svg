@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Illustration astuces WhatsApp">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d3f3e7"/><stop offset="1" stop-color="#eef3ff"/></linearGradient><linearGradient id="p" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0f9d6e"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#g)"/><circle cx="690" cy="370" r="120" fill="#fff" opacity=".3"/>
+<g><rect x="135" y="115" width="260" height="85" rx="28" fill="#fff" stroke="url(#p)" stroke-width="5"/><path d="M170 190 L170 210 L200 190" fill="#fff" stroke="url(#p)" stroke-width="5"/><circle cx="185" cy="158" r="13" fill="#0f9d6e"/><circle cx="230" cy="158" r="13" fill="#2563eb"/><circle cx="275" cy="158" r="13" fill="#0f9d6e"/></g>
+<g><rect x="330" y="220" width="300" height="90" rx="28" fill="url(#p)"/><path d="M590 300 L610 320 L610 290" fill="url(#p)"/><circle cx="385" cy="265" r="14" fill="#fff" opacity=".8"/><circle cx="435" cy="265" r="14" fill="#fff" opacity=".6"/><circle cx="485" cy="265" r="14" fill="#fff" opacity=".4"/></g>
+</svg>
